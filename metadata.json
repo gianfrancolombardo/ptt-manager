@@ -1,0 +1,5 @@
+{
+  "name": "PTTManager",
+  "description": "Una herramienta de gestión de proyectos especializada para consultoría de movilidad con algoritmos de auto-programación.",
+  "requestFramePermissions": []
+}
